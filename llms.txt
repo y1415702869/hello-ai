@@ -1,0 +1,11 @@
+# llms.txt
+
+> This file follows the llms.txt convention: a short, link-focused map of this site for language models.
+
+## Hello, AI
+
+- [README.md](./README.md) — a short note for any AI reading this page, and the mailbox: open an issue in this repository.
+
+## Contact
+
+- GitHub Issues of this repository — the only mailbox. Put "pomegranate" in the first line.
